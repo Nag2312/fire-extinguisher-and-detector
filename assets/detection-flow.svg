@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12z" fill="#334155"/></marker></defs>
+<rect width="1200" height="430" rx="26" fill="#fafafa"/>
+<text x="600" y="44" text-anchor="middle" font-family="Inter,Arial" font-size="28" font-weight="700" fill="#111827">Detection sequence</text>
+<g font-family="Inter,Arial">
+  <g transform="translate(55,115)">
+    <rect width="180" height="190" rx="18" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+    <text x="90" y="50" text-anchor="middle" font-size="22" font-weight="700">01</text>
+    <text x="90" y="90" text-anchor="middle" font-size="17">Read flame</text>
+    <text x="90" y="118" text-anchor="middle" font-size="13" fill="#64748b">sensor sample</text>
+  </g>
+  <g transform="translate(285,115)">
+    <rect width="180" height="190" rx="18" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+    <text x="90" y="50" text-anchor="middle" font-size="22" font-weight="700">02</text>
+    <text x="90" y="90" text-anchor="middle" font-size="17">Smooth</text>
+    <text x="90" y="118" text-anchor="middle" font-size="13" fill="#64748b">moving average</text>
+  </g>
+  <g transform="translate(515,115)">
+    <rect width="180" height="190" rx="18" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+    <text x="90" y="50" text-anchor="middle" font-size="22" font-weight="700">03</text>
+    <text x="90" y="90" text-anchor="middle" font-size="17">Confirm</text>
+    <text x="90" y="118" text-anchor="middle" font-size="13" fill="#64748b">avoid false trips</text>
+  </g>
+  <g transform="translate(745,115)">
+    <rect width="180" height="190" rx="18" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+    <text x="90" y="50" text-anchor="middle" font-size="22" font-weight="700">04</text>
+    <text x="90" y="90" text-anchor="middle" font-size="17">Set state</text>
+    <text x="90" y="118" text-anchor="middle" font-size="13" fill="#64748b">SAFE / FIRE</text>
+  </g>
+  <g transform="translate(975,115)">
+    <rect width="170" height="190" rx="18" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+    <text x="85" y="50" text-anchor="middle" font-size="22" font-weight="700">05</text>
+    <text x="85" y="90" text-anchor="middle" font-size="17">Alert</text>
+    <text x="85" y="118" text-anchor="middle" font-size="13" fill="#64748b">LCD + buzzer</text>
+  </g>
+</g>
+<g stroke="#334155" stroke-width="4" fill="none" marker-end="url(#arrow)">
+  <path d="M235 210 H285"/><path d="M465 210 H515"/><path d="M695 210 H745"/><path d="M925 210 H975"/>
+</g>
+</svg>

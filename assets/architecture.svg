@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Fire detector system architecture</title><desc id="desc">Flame sensor feeds Arduino Uno, which drives LCD status and buzzer alert.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2ff"/></linearGradient>
+  <filter id="s"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-opacity=".12"/></filter>
+  <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#334155"/></marker>
+</defs>
+<rect width="1200" height="520" rx="28" fill="url(#bg)"/>
+<text x="600" y="48" text-anchor="middle" font-family="Inter,Arial" font-size="30" font-weight="700" fill="#0f172a">Fire Detector &amp; Alert System</text>
+<text x="600" y="77" text-anchor="middle" font-family="Inter,Arial" font-size="15" fill="#475569">Sensor → decision logic → human-visible status + audible alarm</text>
+
+<g filter="url(#s)">
+  <rect x="70" y="170" width="240" height="180" rx="22" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="190" cy="225" r="40" fill="#fde68a" stroke="#92400e" stroke-width="4"/>
+  <path d="M190 205 C170 225 189 231 177 251 C205 244 211 228 190 205z" fill="#f97316"/>
+  <text x="190" y="300" text-anchor="middle" font-family="Inter,Arial" font-size="24" font-weight="700" fill="#0f172a">Flame Sensor</text>
+  <text x="190" y="326" text-anchor="middle" font-family="Inter,Arial" font-size="13" fill="#64748b">Normalized signal</text>
+</g>
+
+<g filter="url(#s)">
+  <rect x="430" y="120" width="340" height="280" rx="24" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="470" y="158" width="260" height="70" rx="12" fill="#1e293b" stroke="#64748b"/>
+  <text x="600" y="202" text-anchor="middle" font-family="Inter,Arial" font-size="28" font-weight="700" fill="#e2e8f0">Arduino Uno</text>
+  <text x="600" y="258" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#cbd5e1">Read → filter → confirm</text>
+  <text x="600" y="290" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#cbd5e1">state machine → alert</text>
+  <rect x="510" y="318" width="180" height="46" rx="10" fill="#111827" stroke="#475569"/>
+  <text x="600" y="347" text-anchor="middle" font-family="Inter,Arial" font-size="15" fill="#93c5fd">Detection Core</text>
+</g>
+
+<g filter="url(#s)">
+  <rect x="900" y="85" width="230" height="150" rx="20" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="945" y="120" width="140" height="65" rx="8" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="1015" y="159" text-anchor="middle" font-family="Inter,Arial" font-size="22" font-weight="700" fill="#0f172a">LCD</text>
+  <text x="1015" y="212" text-anchor="middle" font-family="Inter,Arial" font-size="13" fill="#64748b">SAFE / FIRE ALERT</text>
+</g>
+
+<g filter="url(#s)">
+  <rect x="900" y="285" width="230" height="150" rx="20" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="1015" cy="350" r="42" fill="#fee2e2" stroke="#991b1b" stroke-width="4"/>
+  <path d="M985 342 L1045 342 M994 360 L1036 360 M1003 378 L1027 378" stroke="#991b1b" stroke-width="6" stroke-linecap="round"/>
+  <text x="1015" y="416" text-anchor="middle" font-family="Inter,Arial" font-size="15" fill="#64748b">Audible alert</text>
+</g>
+
+<path d="M310 260 H430" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<path d="M770 205 H900" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<path d="M770 335 H900" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<text x="370" y="244" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#475569">sensor data</text>
+<text x="835" y="187" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#475569">status</text>
+<text x="835" y="317" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#475569">alarm</text>
+</svg>

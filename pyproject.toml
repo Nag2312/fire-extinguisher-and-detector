@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fire-detector-alert-system"
+version = "0.1.0"
+description = "Python reference implementation of a flame-sensor fire detector and local alert system."
+requires-python = ">=3.10"
+dependencies = ["matplotlib>=3.8", "numpy>=1.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
